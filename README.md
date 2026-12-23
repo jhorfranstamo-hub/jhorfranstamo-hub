@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy [Tu Nombre Completo]
 
-<!--
-**jhorfranstamo-hub/jhorfranstamo-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Sobre mí
+Soy tecnóloga en Análisis y Desarrollo de Software del SENA, con formación Técnica Laboral en Salud Ocupacional y Técnica Profesional en Investigación Criminalística y Judicial. Me apasiona usar la tecnología para resolver problemas reales y generar impacto positivo en la comunidad. Actualmente estoy desarrollando *Mamá Apoya*, una aplicación móvil pensada para brindar acompañamiento a madres gestantes y en postparto.
 
-Here are some ideas to get you started:
+### 🛠️ Stack Tecnológico
+- 📱 *Desarrollo móvil*: Flutter, FlutterFlow, Dart
+- 🗄️ *Bases de datos*: SQL
+- 💻 *Herramientas*: Git, GitHub, Visual Studio Code, Canva
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Proyectos destacados
+
+#### 🤰 Mamá Apoya
+Aplicación móvil que ofrece información, seguimiento y recursos para madres en etapa de embarazo y postparto.
+- 🛠️ Tecnologías: Flutter, FlutterFlow
+- 📂 Repositorio: Próximamente disponible
+### 📬 Contáctame
+- 📧 Correo: Jhorfrantamo@gmail.com
+- 💼 LinkedIn: Próximamente disponible
