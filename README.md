@@ -1,4 +1,4 @@
-# 👋 ¡Hola! Soy [Tu Nombre Completo]
+# 👋 ¡Hola! Soy Angie Daniela Molina Rincón
 
 ### 💻 Sobre mí
 Soy tecnóloga en Análisis y Desarrollo de Software del SENA, con formación Técnica Laboral en Salud Ocupacional y Técnica Profesional en Investigación Criminalística y Judicial. Me apasiona usar la tecnología para resolver problemas reales y generar impacto positivo en la comunidad. Actualmente estoy desarrollando *Mamá Apoya*, una aplicación móvil pensada para brindar acompañamiento a madres gestantes y en postparto.
